@@ -15,3 +15,26 @@ This guide will help you install git v.1.9.0 in order to develop it for AX.
 3. Configure your username and email. This will identify your commits
 
 `$ git config --global user.name yourname user.email your@email.com`
+
+4. Check if the value has been set
+
+`$ git config --get-all user.name`
+`$ git config --get-all user.email`
+
+## Cloning the Gitax repository
+
+1. Open windows services (start --> Run --> services.msc)
+2. Check which service user Dynamics AX 2012 AOS is running as
+3. Fork this repo by clicking in the fork action, refer to your repository http path
+4. Open a new bash window and clone the repo
+
+`$ git clone https://github.com/youruserthatforked/gitax`
+
+5. When you cloned git created the set of directories, go to the top level 'gitax' folder
+6. Let's add the upstream remote
+
+`$ git remote add upstream https://github.com/fraga/gitax`
+
+7. Now let's fetch the upstream repo
+
+`$ git fetch upstream`
