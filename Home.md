@@ -9,4 +9,4 @@ Gitax is the implementation of git on top of SysVersionControl framework in AX a
 
 ## Installation
 
-* Installing and setting up Git
+* [Installing and setting up Git](https://github.com/fraga/gitax/wiki/Installing-git)
