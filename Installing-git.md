@@ -10,5 +10,8 @@ This guide will help you install git v.1.9.0 in order to develop it for AX.
 1. Open the Bash
 2. Type in the following command to make sure you have Git version 1.9.0
 
-`$ git --version\n
-git version 1.9.0.msysgit.0`
+`$ git --version`
+
+3. Configure your username and email. This will identify your commits
+
+`$ git config --global user.name yourname user.email your@email.com`
