@@ -1,5 +1,5 @@
 ## Introduction
-Gitax is the implementation of git on top of SysVersionControl framework in AX with LibGit2Sharp.
+Gitax is the implementation of git on top of SysVersionControl framework in AX and LibGit2Sharp.
 
 ## Pre Requisites
 
