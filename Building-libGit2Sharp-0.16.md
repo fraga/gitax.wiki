@@ -1,0 +1,1 @@
+1) Download libGit2Sharp version 0.16 from the github source code here 
