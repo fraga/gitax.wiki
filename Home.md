@@ -8,6 +8,8 @@ Gitax is the implementation of git on top of SysVersionControl framework in AX a
 * [LibGit2Sharp v.0.16](https://github.com/libgit2/libgit2sharp/releases/tag/v0.16.0)
 * Visual Studio 2010 SP1
 
+Follow contributing guidelines on CONTRIBUTING.md
+
 ## Installation
 
 * [Installing and setting up Git](https://github.com/fraga/gitax/wiki/Installing-git)
