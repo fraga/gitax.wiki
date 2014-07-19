@@ -40,3 +40,9 @@ This guide will help you install git v.1.9.0 in order to develop it for AX.
 `$ git fetch upstream`
 
 Your basic Git setup is now done
+
+## Additional tools
+
+### GitExtensions
+
+A great tool to be used along git is GitExtensions. It can be downloaded [here](https://code.google.com/p/gitextensions/) and it's open source.
