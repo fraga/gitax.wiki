@@ -12,7 +12,6 @@ Follow contributing guidelines on CONTRIBUTING.md
 
 ## Installation
 
-* Importing the Gitax model
 * [Installing and setting up Git](https://github.com/fraga/gitax/wiki/Installing-git)
 * [Building LibGit2Sharp](https://github.com/fraga/gitax/wiki/Building-libGit2Sharp-0.16)
 * [Setting up AX for LibGit2Sharp library](https://github.com/fraga/gitax/wiki/Setting-Up-AX-for-LibGit2Sharp)
