@@ -18,7 +18,10 @@ This guide will help you install git v.1.9.0 in order to develop it for AX.
 
 4. Check if the value has been set
 
+username
 `$ git config --get-all user.name`
+
+email
 `$ git config --get-all user.email`
 
 ## Cloning the Gitax repository
