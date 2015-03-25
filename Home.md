@@ -4,7 +4,7 @@ Gitax is the implementation of git on top of SysVersionControl framework in AX a
 ## Pre Requisites to Contribute
 
 * Microsoft Dynamics AX 2012 R2 CU7 or R3 (Kernel 6.2.1000.4051, App 6.2.1000.4051)
-* [Git v1.9.0](https://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git)
+* [Git v1.9.5](https://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git)
 * [LibGit2Sharp v.0.21.1](https://github.com/libgit2/libgit2sharp/releases/tag/v0.21.1)
 * Visual Studio 2010 SP1
 
